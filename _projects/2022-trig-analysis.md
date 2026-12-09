@@ -17,7 +17,7 @@ This is how I solved the problem:
 
 I began looking at different truss designs and settled for a Pratt Truss figured below.
 
-![Pratt truss diagram showing member layout and supports](/assets/images/IMG_1398.jpeg)
+![Pratt truss diagram showing member layout and supports]({{ '/assets/images/IMG_1398.jpeg' | relative_url }})
 
 Member forces:
 

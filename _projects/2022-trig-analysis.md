@@ -6,7 +6,7 @@ technologies:
   - MATLAB
   - Python
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/image.png
+image: /assets/images/IMG_1402.jpeg
 
 ---
 
@@ -17,7 +17,7 @@ This is how I solved the problem:
 
 I began looking at different truss designs and settled for a Pratt Truss since the diagonals  figured below.
 
-![Pratt truss diagram showing member layout and supports]({{ '/assets/images/IMG_1402.jpeg' | relative_url }})
+![Pratt truss diagram showing member layout and supports]({{ '/assets/images/IMG_1398.jpeg' | relative_url }})
 
 Member forces:
 ![Pratt truss diagram showing member layout and supports]({{ '/assets/images/image.png' | relative_url }})

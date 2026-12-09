@@ -28,12 +28,13 @@ Cross Section Design:
 ![Pratt truss diagram showing member layout and supports]({{ '/assets/images/IMG_1392.jpeg' | relative_url }})
 The cross-sectional design was selected to provide sufficient strength while keeping the overall weight of the truss relatively low. Hollow square steel tubing was chosen for the truss members, with a cross-sectional area of 184 mm². The dimensions were selected based on the calculated internal member forces and the required factor of safety of 2.
 
-![Pratt truss diagram showing member layout and supports]({{ '/assets/images/IMG_1393.jpeg' | relative_url }})
+![Pratt truss diagram showing member layout and supports]({{ '/assets/images/IMG_1397.jpeg' | relative_url }})
 With the cross section decided, the mass of the truss was calculated using the area of the previously decided cross section.
 
 Max deflection:
 ![Pratt truss diagram showing member layout and supports]({{ '/assets/images/IMG_1394_cropped.jpeg' | relative_url }})
 To calculate the maximum vertical deflection of the truss, the unit-load method was used. First, the internal member forces were calculated under the applied pedestrian loading. Then, an imaginary 1 kN downward load was applied at the center joint of the truss, where the maximum deflection was expected to occur.
+
 ![Pratt truss diagram showing member layout and supports]({{ '/assets/images/jointAB_unitload.jpeg' | relative_url }})
 ![Pratt truss diagram showing member layout and supports]({{ '/assets/images/IMG_1395.jpeg' | relative_url }})
 ![Pratt truss diagram showing member layout and supports]({{ '/assets/images/IMG_1396.jpeg' | relative_url }})

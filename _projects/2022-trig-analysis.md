@@ -1,7 +1,7 @@
 ---
 layout: project
 title: Pedestrian Bridge Design
-description: Class project with Graphs
+description: Designing a pedestrian bridge 
 technologies:
   - MATLAB
   - Python
@@ -28,7 +28,7 @@ Cross Section Design:
 ![Pratt truss diagram showing member layout and supports]({{ '/assets/images/IMG_1392.jpeg' | relative_url }})
 The cross-sectional design was selected to provide sufficient strength while keeping the overall weight of the truss relatively low. Hollow square steel tubing was chosen for the truss members, with a cross-sectional area of 184 mm². The dimensions were selected based on the calculated internal member forces and the required factor of safety of 2.
 
-![Pratt truss diagram showing member layout and supports]({{ '/assets/images/IMG_1397.jpeg' | relative_url }})
+![Pratt truss diagram showing member layout and supports]({{ '/assets/images/IMG_1393 (1).jpeg' | relative_url }})
 With the cross section decided, the mass of the truss was calculated using the area of the previously decided cross section.
 
 Max deflection:
@@ -42,5 +42,6 @@ The individual member contributions were calculated and added together to determ
 
 Truss with self-weight included:
 ![Pratt truss diagram showing member layout and supports]({{ '/assets/images/IMG_1397.jpeg' | relative_url }})
+![Pratt truss diagram showing member layout and supports]({{ '/assets/images/IMG_1400.jpeg' | relative_url }})
 The self-weight of the truss was calculated using the total mass of the steel members and the gravitational acceleration. The resulting weight was then included in the loading analysis to account for the additional forces caused by the structure itself. For simplicity, the self-weight was approximated as being distributed equally among the five bottom joints of the truss. These additional loads were combined with the pedestrian loads to obtain updated member forces, which were then used in the final factor of safety and deflection checks.
 

@@ -15,13 +15,13 @@ The objective of this project is to design a lightweight pedestrian bridge acros
 
 This is how I solved the problem:
 
-I began looking at different truss designs and settled for a Pratt Truss figured below.
+I began looking at different truss designs and settled for a Pratt Truss since the diagonals  figured below.
 
-![Pratt truss diagram showing member layout and supports]({{ '/assets/images/IMG_1398.jpeg' | relative_url }})
+![Pratt truss diagram showing member layout and supports]({{ '/assets/images/IMG_1402.jpeg' | relative_url }})
 
 Member forces:
 ![Pratt truss diagram showing member layout and supports]({{ '/assets/images/image.png' | relative_url }})
-The method of joints was used to determine the internal forces in each member of the truss. Support reactions were first calculated using static equilibrium. Then, each joint was analyzed individually using the equations \(\sum F_x=0\) and \(\sum F_y=0\). This allowed the forces in each member to be determined and classified as either tension or compression. The results were then used to identify the maximum member force and evaluate the safety of the design.
+The method of joints was used to determine the internal forces in each member of the truss. Support reactions were first calculated using static equilibrium. Then, each joint was analyzed individually using the equilibrium in forces and moments. This allowed the forces in each member to be determined and classified as either tension or compression. The results were then used to identify the maximum member force and evaluate the safety of the design.
 
 
 Cross Section Design:
